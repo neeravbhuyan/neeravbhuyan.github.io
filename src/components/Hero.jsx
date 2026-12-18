@@ -23,6 +23,21 @@ export default function Hero() {
           </a>
         </div>
       </motion.div>
+
+      {/* Right: Profile Photo */}
+        <motion.div
+         className="hero-image-wrapper"
+         initial={{ opacity: 0, scale: 0.95 }}
+         animate={{ opacity: 1, scale: 1 }}
+         transition={{ duration: 0.5, delay: 0.15 }}
+        >
+          <img
+            src="/profile.jpg"
+            alt="Neerav Bhuyan"
+            className="hero-photo"
+          />
+        </motion.div>
+      </div>
     </section>
   );
 }
