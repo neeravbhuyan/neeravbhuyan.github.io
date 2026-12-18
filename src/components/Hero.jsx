@@ -18,26 +18,29 @@ export default function Hero() {
           <a href="#contact" className="btn accent">
             Let’s connect
           </a>
-          <a href="/Resume.pdf" className="btn ghost" target="_blank" rel="noreferrer">
+          <a
+            href="/Resume.pdf"
+            className="btn ghost"
+            target="_blank"
+            rel="noreferrer"
+          >
             View CV
           </a>
         </div>
       </motion.div>
 
-      {/* Right: Profile Photo */}
-        <motion.div
-         className="hero-image-wrapper"
-         initial={{ opacity: 0, scale: 0.95 }}
-         animate={{ opacity: 1, scale: 1 }}
-         transition={{ duration: 0.5, delay: 0.15 }}
-        >
-          <img
-            src="/profile.jpg"
-            alt="Neerav Bhuyan"
-            className="hero-photo"
-          />
-        </motion.div>
-      </div>
+      <motion.div
+        className="hero-photo-wrapper"
+        initial={{ opacity: 0, scale: 0.94 }}
+        animate={{ opacity: 1, scale: 1 }}
+        transition={{ duration: 0.85, delay: 0.15, ease: "easeOut" }}
+      >
+        <img
+          src="/profile.jpg"
+          alt={profile.name}
+          className="hero-photo"
+        />
+      </motion.div>
     </section>
   );
 }
